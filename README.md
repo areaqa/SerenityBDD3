@@ -1,0 +1,5 @@
+Pruebas en selenium con SerenityBDD Windows 11 java 17.0.12 2024-07-16 LTS IDE: Eclipse Version: 2025-09 (4.37.0) Proyecto con patrón de diseño POM
+
+Pasos: Abre la url En el menu izquierdo vertical hace click en la opcion “Laptop” Selecciona un producto laptop Lo añade al carro de compra Espera que muestre el alerta Se hace click en aceptar el alerta y se cierra Para volver al home se hace click en el menú superior En el menú izquierdo vertical hace click en la opción “Monitors” Selecciona un producto Monitors Lo añade al carro de compra Espera que muestre el alerta Se hace click en aceptar el alerta y se cierra Se hace click en el menú superior en la opción “Cart” Se presiona el botón “Place Order” y se abre un formulario Se completa los campos del formulario Para enviar formulario se presiona botón “Purchase” Se muestra un banner de término exitoso del proceso y se presiona botón “Ok”
+
+Conclusión: Se concluye que el proceso de compras en el ecommerce funcionó correctamente, no se encontró retardo en la carga de elementos que detuviera la automatización y los elementos fueron encontrados facilmente
